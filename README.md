@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0d1117,50:4c1d95,100:8b5cf6&section=header&text=Room%20Designer%20Studio&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" alt="Room Designer Studio Header"/>
+<img src="https://capsule-render.vercel.app/api?type=slice&height=125&color=0:0d1117,50:4c1d95,100:8b5cf6&section=header&text=Room%20Designer%20Studio&fontSize=40&fontColor=ffffff&fontAlignY=40&animation=scaleIn" width="100%" alt="Room Designer Studio Header"/>
 
 <a href="https://roomdesignerstudio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=21&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=680&lines=Plan+a+room+or+entire+flat+in+2D.;Walk+through+it+in+real-time+3D.;147+furniture+pieces+%2B+Photo-to-3D.;100%25+local+offline+PWA+in+your+browser." alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=680&lines=Plan+a+room+or+entire+flat+in+2D.;Walk+through+it+in+real-time+3D.;147+furniture+pieces+%2B+Photo-to-3D.;100%25+local+offline+PWA+in+your+browser." alt="Typing animation"/>
 </a>
 
 <br/>
