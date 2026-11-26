@@ -26,6 +26,11 @@
 
 **Room Designer Studio** lets you plan a room or a whole flat on a 2D floor plan, verify clearances and service points, and walk around it in real-time 3D. It runs **100% in your browser** as an offline-capable PWA — designs stay on your device with no account and no cloud.
 
+<p align="center">
+  <img src="docs/assets/images/room-2d.jpg" alt="A furnished living room on the 2D plan" width="49%" />
+  <img src="docs/assets/images/room-3d.jpg" alt="The same room in 3D" width="49%" />
+</p>
+
 ---
 
 ## Features
@@ -52,6 +57,15 @@
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="docs/assets/images/walkthrough.jpg" alt="First-person walkthrough" width="49%" />
+  <img src="docs/assets/images/flat-3d.jpg" alt="2BHK flat in 3D" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/assets/images/flat-plan.jpg" alt="2BHK flat plan" width="49%" />
+  <img src="docs/assets/images/export-png.jpg" alt="Exported floor plan" width="49%" />
+</p>
 
 ---
 
